@@ -1,0 +1,7 @@
+id: c4061986-b822-4a45-b0b7-e4eb91424708
+type: datasources
+name: Datasources
+description: Datasources let you define how your application interacts with data storage systems.
+children:
+- id: 3df4df59-859c-4ef2-9bf3-4b1f25d6969c
+  type: datasource
